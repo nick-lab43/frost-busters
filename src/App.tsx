@@ -13,11 +13,11 @@ function Header() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
   const links = [{to:"/",label:"Home"},{to:"/services",label:"Services"},{to:"/about",label:"About"},{to:"/projects",label:"Projects"},{to:"/contact",label:"Contact"}];
-  return <header className="site-header">
+  return <><a className="skip-link" href="#main-content">Skip to content</a><header className="site-header">
     <div className="topline"><div className="container topline-inner"><span><MapPin size={13}/> Serving Cape Town and surrounds</span><span className="topline-contact"><a href={`tel:${contact.phoneLink}`}><Phone size={13}/>{contact.phone}</a><a href={`mailto:${contact.email}`}><Mail size={13}/>{contact.email}</a></span></div></div>
-    <div className="container nav-wrap"><Brand/><nav className={open?"nav-links open":"nav-links"}>{links.map(l=><NavLink key={l.to} to={l.to} end={l.to==="/"} onClick={()=>setOpen(false)} className={({isActive})=>isActive?"active":""}>{l.label}</NavLink>)}<Link className="button button-small nav-cta" to="/contact">Request a quote <ArrowUpRight size={15}/></Link></nav><button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={open} onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></div>
+    <div className="container nav-wrap"><Brand/><nav id="primary-navigation" aria-label="Main navigation" className={open?"nav-links open":"nav-links"}>{links.map(l=><NavLink key={l.to} to={l.to} end={l.to==="/"} onClick={()=>setOpen(false)} className={({isActive})=>isActive?"active":""}>{l.label}</NavLink>)}<Link className="button button-small nav-cta" to="/contact">Request a quote <ArrowUpRight size={15}/></Link></nav><button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={open} aria-controls="primary-navigation" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></div>
     {location.pathname!=="/" && <div className="nav-rule"/>}
-  </header>;
+  </header></>;
 }
 
 function Footer() {
@@ -70,5 +70,5 @@ function Contact() {
 }
 
 export default function App() {
-  return <><Header/><main><Routes><Route path="/" element={<Home/>}/><Route path="/services" element={<Services/>}/><Route path="/about" element={<About/>}/><Route path="/projects" element={<Projects/>}/><Route path="/contact" element={<Contact/>}/><Route path="*" element={<Home/>}/></Routes></main><Footer/><WhatsAppFloat/></>;
+  return <><Header/><main id="main-content" tabIndex={-1}><Routes><Route path="/" element={<Home/>}/><Route path="/services" element={<Services/>}/><Route path="/about" element={<About/>}/><Route path="/projects" element={<Projects/>}/><Route path="/contact" element={<Contact/>}/><Route path="*" element={<Home/>}/></Routes></main><Footer/><WhatsAppFloat/></>;
 }
