@@ -998,3 +998,949 @@
 
           <!-- FAQ ACCORDION SECTION -->
           <div class="max-w-4xl mx-auto pt-6">
+            <div class="text-center mb-10">
+              <span class="text-xs font-bold uppercase tracking-widest text-frost-600">Helpful Answers</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-frost-900 mt-1">
+                Frequently Asked Questions
+              </h2>
+            </div>
+
+            <div class="space-y-3" id="faq-container">
+              <!-- FAQ 1 -->
+              <div class="border border-frost-200 rounded-2xl overflow-hidden bg-white">
+                <button type="button" onclick="toggleFaq(0)" class="w-full flex items-center justify-between p-5 text-left font-bold text-frost-900 hover:bg-frost-50 transition-colors">
+                  <span>How often should I service my air conditioner in Cape Town?</span>
+                  <i id="faq-icon-0" class="fa-solid fa-chevron-down text-frost-600 transition-transform"></i>
+                </button>
+                <div id="faq-body-0" class="px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                  For residential homes, we recommend a full professional service once every 12 months (ideally before summer). For coastal properties exposed to sea salt (Sea Point, Blouberg, Strand) or commercial offices/restaurants running daily, servicing every 6 months prevents corrosion, keeps electricity usage low, and maintains healthy indoor air quality.
+                </div>
+              </div>
+
+              <!-- FAQ 2 -->
+              <div class="border border-frost-200 rounded-2xl overflow-hidden bg-white">
+                <button type="button" onclick="toggleFaq(1)" class="w-full flex items-center justify-between p-5 text-left font-bold text-frost-900 hover:bg-frost-50 transition-colors">
+                  <span>What are the warning signs that a commercial fridge or cold room needs urgent repair?</span>
+                  <i id="faq-icon-1" class="fa-solid fa-chevron-down text-frost-600 transition-transform"></i>
+                </button>
+                <div id="faq-body-1" class="hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                  Watch out for rising cabinet temperatures, ice build-up on the evaporator coil, water pooling underneath the unit, a compressor that runs continuously without cycling off, or unusual humming/clicking noises. Call us immediately on 079 187 0281 before perishable stock spoils.
+                </div>
+              </div>
+
+              <!-- FAQ 3 -->
+              <div class="border border-frost-200 rounded-2xl overflow-hidden bg-white">
+                <button type="button" onclick="toggleFaq(2)" class="w-full flex items-center justify-between p-5 text-left font-bold text-frost-900 hover:bg-frost-50 transition-colors">
+                  <span>Does an air conditioner ever "use up" its gas?</span>
+                  <i id="faq-icon-2" class="fa-solid fa-chevron-down text-frost-600 transition-transform"></i>
+                </button>
+                <div id="faq-body-2" class="hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                  No—refrigerant operates inside a closed loop. If your unit is low on gas, there is a leak at a flare connection, service valve, or coil. Our technicians always pressure-test and repair the leak first before recharging with the exact manufacturer-specified refrigerant weight.
+                </div>
+              </div>
+
+              <!-- FAQ 4 -->
+              <div class="border border-frost-200 rounded-2xl overflow-hidden bg-white">
+                <button type="button" onclick="toggleFaq(3)" class="w-full flex items-center justify-between p-5 text-left font-bold text-frost-900 hover:bg-frost-50 transition-colors">
+                  <span>Which areas in Cape Town do you cover?</span>
+                  <i id="faq-icon-3" class="fa-solid fa-chevron-down text-frost-600 transition-transform"></i>
+                </button>
+                <div id="faq-body-3" class="hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                  We cover the entire Greater Cape Town metropole—including the City Bowl, Atlantic Seaboard, Southern Suburbs, Northern Suburbs, Century City, Table View/Blouberg, South Peninsula, and the Helderberg/Stellenbosch corridor.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 4: PROJECTS & GALLERY PAGE                                     -->
+    <!-- =================================================================== -->
+    <section id="page-projects" class="page-view">
+      <!-- Header Banner -->
+      <div class="bg-gradient-to-br from-frost-900 via-frost-800 to-frost-700 text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-frost-300 bg-white/10 px-3.5 py-1.5 rounded-full mb-4">
+              <i class="fa-solid fa-camera"></i> Recent Cape Town Work
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">
+              Projects &amp; Field Gallery
+            </h1>
+            <p class="text-frost-100 text-base sm:text-lg mt-4 leading-relaxed">
+              Explore recent air conditioning installations, commercial refrigeration repairs, and preventative maintenance projects completed across Cape Town.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filterable Portfolio Grid -->
+      <div class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Category Filter Buttons -->
+          <div class="flex flex-wrap items-center justify-center gap-3 mb-12" role="tablist" aria-label="Project Categories">
+            <button type="button" onclick="filterProjects('all')" data-filter="all" class="project-filter-btn bg-frost-700 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-all">
+              All Projects
+            </button>
+            <button type="button" onclick="filterProjects('ac')" data-filter="ac" class="project-filter-btn bg-frost-50 text-frost-700 hover:bg-frost-100 font-bold text-sm px-5 py-2.5 rounded-full transition-all">
+              Air Conditioning
+            </button>
+            <button type="button" onclick="filterProjects('refrigeration')" data-filter="refrigeration" class="project-filter-btn bg-frost-50 text-frost-700 hover:bg-frost-100 font-bold text-sm px-5 py-2.5 rounded-full transition-all">
+              Commercial Refrigeration
+            </button>
+            <button type="button" onclick="filterProjects('maintenance')" data-filter="maintenance" class="project-filter-btn bg-frost-50 text-frost-700 hover:bg-frost-100 font-bold text-sm px-5 py-2.5 rounded-full transition-all">
+              Maintenance &amp; Electrical
+            </button>
+          </div>
+
+          <!-- Projects Grid -->
+          <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <article data-category="ac" class="project-card group bg-white rounded-3xl border border-frost-100 shadow-frost overflow-hidden flex flex-col">
+              <div class="relative h-60 overflow-hidden bg-frost-900">
+                <img
+                  src="https://images.unsplash.com/photo-1631545806609-35d4ae440431?auto=format&fit=crop&w=900&q=80"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x600/0066B2/FFFFFF?text=Inverter+Split+AC+Installation';"
+                  alt="Inverter Split AC Installation in Claremont"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 bg-frost-700 text-white text-xs font-bold px-3 py-1 rounded-full">
+                  Air Conditioning
+                </span>
+                <span class="absolute bottom-3 right-3 bg-white/95 text-frost-900 text-xs font-bold px-3 py-1 rounded-lg shadow">
+                  <i class="fa-solid fa-location-dot text-frost-600 mr-1"></i> Claremont
+                </span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-extrabold text-lg text-frost-900">Multi-Room Inverter Split Installation</h3>
+                  <p class="text-sm text-slate-600 mt-2">
+                    Supplied and installed 3x high-efficiency R32 inverter split air conditioners with concealed trunking and anti-corrosion outdoor brackets.
+                  </p>
+                </div>
+                <div class="mt-4 pt-4 border-t border-frost-100 flex items-center justify-between text-xs font-semibold text-frost-600">
+                  <span>Residential • 12k &amp; 18k BTU</span>
+                  <button type="button" onclick="openProjectModal('Multi-Room Inverter Split Installation', 'Claremont, Cape Town', 'Complete supply and back-to-back installation of three energy-saving inverter air conditioners with weatherproof trunking and surge protection.', 'https://images.unsplash.com/photo-1631545806609-35d4ae440431?auto=format&fit=crop&w=1200&q=80')" class="hover:underline">
+                    View Details →
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article data-category="refrigeration" class="project-card group bg-white rounded-3xl border border-frost-100 shadow-frost overflow-hidden flex flex-col">
+              <div class="relative h-60 overflow-hidden bg-frost-900">
+                <img
+                  src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x600/0A3678/FFFFFF?text=Cold+Room+Overhaul';"
+                  alt="Commercial Walk-In Cold Room Refurbishment in Paarden Eiland"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 bg-frost-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                  Commercial Refrigeration
+                </span>
+                <span class="absolute bottom-3 right-3 bg-white/95 text-frost-900 text-xs font-bold px-3 py-1 rounded-lg shadow">
+                  <i class="fa-solid fa-location-dot text-frost-600 mr-1"></i> Paarden Eiland
+                </span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-extrabold text-lg text-frost-900">Walk-In Cold Room Condenser &amp; Control Upgrade</h3>
+                  <p class="text-sm text-slate-600 mt-2">
+                    Replaced failed condensing unit, calibrated digital Dixell temperature controller, and re-sealed insulated cold room doors for a food distributor.
+                  </p>
+                </div>
+                <div class="mt-4 pt-4 border-t border-frost-100 flex items-center justify-between text-xs font-semibold text-frost-600">
+                  <span>Cold Storage • +2°C Chiller</span>
+                  <button type="button" onclick="openProjectModal('Walk-In Cold Room Condenser & Control Upgrade', 'Paarden Eiland, Cape Town', 'Full refrigeration recovery, new condensing unit installation, electronic controller programming, and door gasket replacement.', 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80')" class="hover:underline">
+                    View Details →
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article data-category="maintenance" class="project-card group bg-white rounded-3xl border border-frost-100 shadow-frost overflow-hidden flex flex-col">
+              <div class="relative h-60 overflow-hidden bg-frost-900">
+                <img
+                  src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x600/0284C7/FFFFFF?text=Commercial+HVAC+Servicing';"
+                  alt="Commercial Rooftop & Ducted HVAC Servicing in Century City"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 bg-frost-500 text-white text-xs font-bold px-3 py-1 rounded-full">
+                  Maintenance &amp; Electrical
+                </span>
+                <span class="absolute bottom-3 right-3 bg-white/95 text-frost-900 text-xs font-bold px-3 py-1 rounded-lg shadow">
+                  <i class="fa-solid fa-location-dot text-frost-600 mr-1"></i> Century City
+                </span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-extrabold text-lg text-frost-900">Corporate Office Cassette HVAC Preventative SLA</h3>
+                  <p class="text-sm text-slate-600 mt-2">
+                    Quarterly chemical coil sanitising, condensate pump testing, and electrical contactor inspection across 14 ceiling cassette units.
+                  </p>
+                </div>
+                <div class="mt-4 pt-4 border-t border-frost-100 flex items-center justify-between text-xs font-semibold text-frost-600">
+                  <span>Commercial Office • 14 Units</span>
+                  <button type="button" onclick="openProjectModal('Corporate Office Cassette HVAC Preventative SLA', 'Century City, Cape Town', 'Scheduled preventative maintenance contract covering chemical coil washing, drain pump verification, amp-draw testing, and filter replacement.', 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=80')" class="hover:underline">
+                    View Details →
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article data-category="refrigeration" class="project-card group bg-white rounded-3xl border border-frost-100 shadow-frost overflow-hidden flex flex-col">
+              <div class="relative h-60 overflow-hidden bg-frost-900">
+                <img
+                  src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x600/0A3678/FFFFFF?text=Restaurant+Kitchen+Refrigeration';"
+                  alt="Restaurant Under-Bar & Prep Fridge Repairs in Sea Point"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 bg-frost-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                  Commercial Refrigeration
+                </span>
+                <span class="absolute bottom-3 right-3 bg-white/95 text-frost-900 text-xs font-bold px-3 py-1 rounded-lg shadow">
+                  <i class="fa-solid fa-location-dot text-frost-600 mr-1"></i> Sea Point
+                </span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-extrabold text-lg text-frost-900">Hospitality Under-Bar &amp; Ice Machine Overhaul</h3>
+                  <p class="text-sm text-slate-600 mt-2">
+                    Emergency compressor replacement, condenser descaling, and R134a recharge for a busy Atlantic Seaboard beachfront restaurant.
+                  </p>
+                </div>
+                <div class="mt-4 pt-4 border-t border-frost-100 flex items-center justify-between text-xs font-semibold text-frost-600">
+                  <span>Hospitality • Same-Day Fix</span>
+                  <button type="button" onclick="openProjectModal('Hospitality Under-Bar & Ice Machine Overhaul', 'Sea Point, Cape Town', 'Rapid evening breakdown repair restoring under-bar beverage coolers and commercial ice production ahead of peak weekend trade.', 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80')" class="hover:underline">
+                    View Details →
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article data-category="ac" class="project-card group bg-white rounded-3xl border border-frost-100 shadow-frost overflow-hidden flex flex-col">
+              <div class="relative h-60 overflow-hidden bg-frost-900">
+                <img
+                  src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x600/0066B2/FFFFFF?text=Ducted+Air+Conditioning+Bellville';"
+                  alt="Commercial Ducted Air Conditioning Repair in Bellville"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 bg-frost-700 text-white text-xs font-bold px-3 py-1 rounded-full">
+                  Air Conditioning
+                </span>
+                <span class="absolute bottom-3 right-3 bg-white/95 text-frost-900 text-xs font-bold px-3 py-1 rounded-lg shadow">
+                  <i class="fa-solid fa-location-dot text-frost-600 mr-1"></i> Bellville
+                </span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-extrabold text-lg text-frost-900">Retail Store Ducted AC Fault Diagnostics &amp; Regas</h3>
+                  <p class="text-sm text-slate-600 mt-2">
+                    Located and brazed a copper suction line leak, pressure-tested with nitrogen, and recharged a 48,000 BTU hide-away unit.
+                  </p>
+                </div>
+                <div class="mt-4 pt-4 border-t border-frost-100 flex items-center justify-between text-xs font-semibold text-frost-600">
+                  <span>Retail HVAC • 48,000 BTU</span>
+                  <button type="button" onclick="openProjectModal('Retail Store Ducted AC Fault Diagnostics & Regas', 'Bellville, Cape Town', 'Precision leak detection, copper brazing, filter drier replacement, and full R410A refrigerant recharge.', 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80')" class="hover:underline">
+                    View Details →
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article data-category="maintenance" class="project-card group bg-white rounded-3xl border border-frost-100 shadow-frost overflow-hidden flex flex-col">
+              <div class="relative h-60 overflow-hidden bg-frost-900">
+                <img
+                  src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x600/0284C7/FFFFFF?text=Coastal+Corrosion+Protection';"
+                  alt="Coastal Aircon Coil Treatment in Bloubergstrand"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 bg-frost-500 text-white text-xs font-bold px-3 py-1 rounded-full">
+                  Maintenance &amp; Electrical
+                </span>
+                <span class="absolute bottom-3 right-3 bg-white/95 text-frost-900 text-xs font-bold px-3 py-1 rounded-lg shadow">
+                  <i class="fa-solid fa-location-dot text-frost-600 mr-1"></i> Bloubergstrand
+                </span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-extrabold text-lg text-frost-900">Coastal Anti-Corrosion Coating &amp; Surge Protection</h3>
+                  <p class="text-sm text-slate-600 mt-2">
+                    Applied marine-grade protective fin coating and installed dedicated isolator surge protection on beachfront residential condensers.
+                  </p>
+                </div>
+                <div class="mt-4 pt-4 border-t border-frost-100 flex items-center justify-between text-xs font-semibold text-frost-600">
+                  <span>Coastal Protection • West Coast</span>
+                  <button type="button" onclick="openProjectModal('Coastal Anti-Corrosion Coating & Surge Protection', 'Bloubergstrand, Cape Town', 'Salt-air desalination wash, protective condenser fin treatment, and electrical isolator upgrade.', 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80')" class="hover:underline">
+                    View Details →
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 5: CONTACT & QUOTE REQUEST PAGE                                -->
+    <!-- =================================================================== -->
+    <section id="page-contact" class="page-view">
+      <!-- Header Banner -->
+      <div class="bg-gradient-to-br from-frost-900 via-frost-800 to-frost-700 text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-frost-300 bg-white/10 px-3.5 py-1.5 rounded-full mb-4">
+              <i class="fa-solid fa-headset"></i> Get In Touch
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">
+              Book a Technician or Request a Free Quote
+            </h1>
+            <p class="text-frost-100 text-base sm:text-lg mt-4 leading-relaxed">
+              Need an air conditioning installation quote, routine service, or urgent refrigeration repair in Cape Town? Reach out directly or complete our quick dispatch form below.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Cards & Interactive Booking Form -->
+      <div class="py-16 bg-frost-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-10">
+            <!-- Left Direct Contact Details -->
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-white p-6 sm:p-8 rounded-3xl border border-frost-100 shadow-frost space-y-6">
+                <h2 class="text-2xl font-extrabold text-frost-900">Direct Contact Details</h2>
+                <p class="text-sm text-slate-600">
+                  Speak directly with our Cape Town dispatch desk for immediate scheduling and technical advice.
+                </p>
+
+                <!-- Phone / WhatsApp -->
+                <div class="flex items-start gap-4 p-4 rounded-2xl bg-frost-50 border border-frost-100">
+                  <div class="w-12 h-12 rounded-xl bg-frost-700 text-white flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-phone-volume"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-frost-600">Call or WhatsApp</p>
+                    <a href="tel:+27791870281" class="text-xl font-extrabold text-frost-900 hover:text-frost-600 transition-colors block mt-0.5">
+                      079 187 0281
+                    </a>
+                    <a href="https://wa.me/27791870281" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 hover:text-emerald-700 mt-1">
+                      <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp Now →
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-start gap-4 p-4 rounded-2xl bg-frost-50 border border-frost-100">
+                  <div class="w-12 h-12 rounded-xl bg-frost-600 text-white flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-frost-600">Email Enquiries &amp; Quotes</p>
+                    <a href="mailto:info@frostbursters.co.za" class="text-base sm:text-lg font-extrabold text-frost-900 hover:text-frost-600 transition-colors block mt-0.5 break-all">
+                      info@frostbursters.co.za
+                    </a>
+                    <p class="text-xs text-slate-500 mt-1">We respond promptly to all quote requests</p>
+                  </div>
+                </div>
+
+                <!-- Location & Hours -->
+                <div class="flex items-start gap-4 p-4 rounded-2xl bg-frost-50 border border-frost-100">
+                  <div class="w-12 h-12 rounded-xl bg-frost-800 text-white flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-frost-600">Service Region &amp; Hours</p>
+                    <p class="text-base font-extrabold text-frost-900 mt-0.5">Cape Town, Western Cape</p>
+                    <p class="text-xs text-slate-600 mt-1">Mon – Sat: 07:30 – 18:00</p>
+                    <p class="text-xs font-bold text-thermal-600 mt-0.5">24/7 Emergency Refrigeration &amp; AC Callouts</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Interactive Quote / Service Request Form -->
+            <div class="lg:col-span-7">
+              <div class="bg-white p-6 sm:p-10 rounded-3xl border border-frost-100 shadow-frost">
+                <h2 class="text-2xl font-extrabold text-frost-900 mb-2">Send a Service or Quote Request</h2>
+                <p class="text-sm text-slate-600 mb-6">
+                  Fill in your details below. You can submit directly on-site or launch a pre-filled WhatsApp / Email message to our team.
+                </p>
+
+                <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-5">
+                  <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="q-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name / Business *</label>
+                      <input type="text" id="q-name" required placeholder="e.g. Johan Botha / Harbour Cafe" class="w-full rounded-xl border border-frost-200 bg-frost-50/40 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-frost-500" />
+                    </div>
+                    <div>
+                      <label for="q-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                      <input type="tel" id="q-phone" required placeholder="e.g. 079 187 0281" class="w-full rounded-xl border border-frost-200 bg-frost-50/40 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-frost-500" />
+                    </div>
+                  </div>
+
+                  <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="q-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email Address</label>
+                      <input type="email" id="q-email" placeholder="you@example.co.za" class="w-full rounded-xl border border-frost-200 bg-frost-50/40 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-frost-500" />
+                    </div>
+                    <div>
+                      <label for="q-suburb" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Cape Town Suburb *</label>
+                      <input type="text" id="q-suburb" required placeholder="e.g. Bellville, Sea Point, Claremont" class="w-full rounded-xl border border-frost-200 bg-frost-50/40 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-frost-500" />
+                    </div>
+                  </div>
+
+                  <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="q-service" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Service Required *</label>
+                      <select id="q-service" class="w-full rounded-xl border border-frost-200 bg-frost-50/40 px-4 py-3 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-frost-500">
+                        <option value="Air Conditioning Installation">Air Conditioning Installation</option>
+                        <option value="Air Conditioning Repair / Regas">Air Conditioning Repair / Regas</option>
+                        <option value="Air Conditioning Routine Service">Air Conditioning Routine Service</option>
+                        <option value="Commercial Refrigeration Repair / Service">Commercial Refrigeration Repair / Service</option>
+                        <option value="Cold Room / Freezer Room Maintenance">Cold Room / Freezer Room Maintenance</option>
+                        <option value="Electrical / Climate Control Diagnostics">Electrical / Climate Control Diagnostics</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label for="q-urgency" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Priority Level</label>
+                      <select id="q-urgency" class="w-full rounded-xl border border-frost-200 bg-frost-50/40 px-4 py-3 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-frost-500">
+                        <option value="Standard Booking / Free Quote">Standard Booking / Free Quote</option>
+                        <option value="Urgent Same-Day Callout">Urgent Same-Day Callout</option>
+                        <option value="Emergency Breakdown (Cold Room / Critical)">Emergency Breakdown (Cold Room / Critical)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="q-details" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Equipment Details / Issue Description *</label>
+                    <textarea id="q-details" rows="4" required placeholder="Tell us about your air conditioner or refrigeration equipment (e.g., unit brand/size, room size, error code, or cooling issue)..." class="w-full rounded-xl border border-frost-200 bg-frost-50/40 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-frost-500"></textarea>
+                  </div>
+
+                  <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <button type="submit" class="flex-1 bg-frost-700 hover:bg-frost-600 text-white font-bold text-sm py-4 px-6 rounded-xl shadow-frost transition-all flex items-center justify-center gap-2">
+                      <i class="fa-solid fa-paper-plane"></i>
+                      <span>Submit Request</span>
+                    </button>
+                    <button type="button" onclick="sendFormViaWhatsApp()" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-4 px-6 rounded-xl transition-colors flex items-center justify-center gap-2">
+                      <i class="fa-brands fa-whatsapp text-lg"></i>
+                      <span>Send via WhatsApp</span>
+                    </button>
+                  </div>
+                </form>
+
+                <!-- Confirmation Message Box (Replaces any alert()) -->
+                <div id="quote-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+                  <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-circle-check text-emerald-600 text-xl mt-0.5"></i>
+                    <div class="space-y-2">
+                      <h3 class="font-extrabold text-base">Request Received by Frostbursters!</h3>
+                      <p id="quote-confirmation-text" class="text-sm text-emerald-800"></p>
+                      <div class="flex flex-wrap gap-3 pt-1">
+                        <a id="quote-mailto-link" href="mailto:info@frostbursters.co.za" class="inline-flex items-center gap-1.5 text-xs font-bold bg-white border border-emerald-300 px-3.5 py-2 rounded-lg text-emerald-800 hover:bg-emerald-100">
+                          <i class="fa-solid fa-envelope"></i> Also Send via Email Client
+                        </a>
+                        <a href="tel:+27791870281" class="inline-flex items-center gap-1.5 text-xs font-bold bg-frost-700 text-white px-3.5 py-2 rounded-lg hover:bg-frost-600">
+                          <i class="fa-solid fa-phone"></i> Call 079 187 0281
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- PROJECT LIGHTBOX MODAL                                                -->
+  <!-- ===================================================================== -->
+  <div id="project-modal" class="hidden fixed inset-0 z-50 bg-frost-900/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-frost-100">
+      <div class="relative h-64 sm:h-80 bg-frost-900">
+        <img id="modal-img" src="" alt="Project Preview" class="w-full h-full object-cover" />
+        <button type="button" onclick="closeProjectModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-frost-900 flex items-center justify-center shadow-lg" aria-label="Close modal">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-3">
+        <span id="modal-location" class="inline-flex items-center gap-1.5 text-xs font-bold text-frost-600 bg-frost-50 px-3 py-1 rounded-full"></span>
+        <h3 id="modal-title" class="text-2xl font-extrabold text-frost-900"></h3>
+        <p id="modal-desc" class="text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+        <div class="pt-4 flex flex-wrap gap-3">
+          <button type="button" onclick="closeProjectModal(); navigateTo('contact');" class="bg-frost-700 hover:bg-frost-600 text-white font-bold text-sm px-5 py-3 rounded-xl transition-colors">
+            Request Similar Project Quote
+          </button>
+          <button type="button" onclick="closeProjectModal()" class="bg-frost-50 hover:bg-frost-100 text-frost-800 font-bold text-sm px-5 py-3 rounded-xl transition-colors">
+            Close Preview
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING WHATSAPP & CALL QUICK-ACTION BUTTON                          -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+    <a href="https://wa.me/27791870281?text=Hello%20Frostbursters%2C%20I%20need%20assistance%20with%20Air%20Conditioning%20%2F%20Refrigeration%20in%20Cape%20Town." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center text-2xl transition-transform hover:scale-110">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- GLOBAL FOOTER                                                         -->
+  <!-- ===================================================================== -->
+  <footer class="bg-frost-900 text-white pt-16 pb-10 border-t border-frost-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-frost-800">
+        <!-- Brand Column -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-frost-600 to-frost-400 p-2 flex items-center justify-center">
+              <i class="fa-solid fa-snowflake text-white text-xl"></i>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-xl leading-none">
+                <span class="text-white">Frost</span><span class="text-red-400">Bursters</span>
+              </div>
+              <p class="text-[11px] text-frost-300 uppercase tracking-wider mt-1">Your Local Climate Control Experts</p>
+            </div>
+          </div>
+          <p class="text-sm text-frost-200/90 leading-relaxed">
+            Professional installation, repair, and preventative servicing of air conditioning and commercial refrigeration equipment across Cape Town.
+          </p>
+          <p class="text-xs font-bold uppercase tracking-wider text-frost-400">
+            Air Conditioning • Refrigeration • Electrical
+          </p>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h3 class="font-bold text-base text-white mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm text-frost-200">
+            <li><a href="#home" onclick="navigateTo('home', event)" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="#services" onclick="navigateTo('services', event)" class="hover:text-white transition-colors">Our Services</a></li>
+            <li><a href="#about" onclick="navigateTo('about', event)" class="hover:text-white transition-colors">About Us &amp; FAQs</a></li>
+            <li><a href="#projects" onclick="navigateTo('projects', event)" class="hover:text-white transition-colors">Projects &amp; Gallery</a></li>
+            <li><a href="#contact" onclick="navigateTo('contact', event)" class="hover:text-white transition-colors">Contact &amp; Free Quote</a></li>
+          </ul>
+        </div>
+
+        <!-- Core Services -->
+        <div>
+          <h3 class="font-bold text-base text-white mb-4">Our Services</h3>
+          <ul class="space-y-2.5 text-sm text-frost-200">
+            <li>Split &amp; Ducted AC Installation</li>
+            <li>Air Conditioner Repairs &amp; Regassing</li>
+            <li>Commercial Cold &amp; Freezer Rooms</li>
+            <li>Display Fridges &amp; Ice Machines</li>
+            <li>Preventative Maintenance Contracts</li>
+          </ul>
+        </div>
+
+        <!-- Cape Town Contact Info -->
+        <div>
+          <h3 class="font-bold text-base text-white mb-4">Contact Cape Town</h3>
+          <ul class="space-y-3 text-sm text-frost-200">
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-phone text-frost-400"></i>
+              <a href="tel:+27791870281" class="font-bold text-white hover:text-frost-300">079 187 0281</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-envelope text-frost-400"></i>
+              <a href="mailto:info@frostbursters.co.za" class="hover:text-white break-all">info@frostbursters.co.za</a>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-location-dot text-frost-400 mt-1"></i>
+              <span>Cape Town, Western Cape, South Africa</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-frost-300">
+        <p>&copy; <span id="current-year"></span> Frostbursters Refrigeration And Air Conditioning. All rights reserved.</p>
+        <p>Installation • Maintenance • Repair | Cape Town</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: MULTIPAGE ROUTER, INTERACTIVE TOOLS & FORM LOGIC          -->
+  <!-- ===================================================================== -->
+  <script>
+    // Set current footer year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Valid pages list
+    const VALID_PAGES = ['home', 'services', 'about', 'projects', 'contact'];
+
+    /**
+     * Navigate smoothly between the 5 pages and update URL hash + active nav states
+     */
+    function navigateTo(pageId, event) {
+      if (event) event.preventDefault();
+      const targetPage = VALID_PAGES.includes(pageId) ? pageId : 'home';
+
+      // Hide all pages and show active page
+      document.querySelectorAll('.page-view').forEach((section) => {
+        section.classList.remove('active');
+      });
+      const activeSection = document.getElementById(`page-${targetPage}`);
+      if (activeSection) {
+        activeSection.classList.add('active');
+      }
+
+      // Update Desktop Active Nav Styling
+      document.querySelectorAll('[data-nav]').forEach((link) => {
+        if (link.getAttribute('data-nav') === targetPage) {
+          link.classList.add('nav-link-active');
+        } else {
+          link.classList.remove('nav-link-active');
+        }
+      });
+
+      // Update Mobile Active Nav Styling
+      document.querySelectorAll('[data-nav-mobile]').forEach((link) => {
+        if (link.getAttribute('data-nav-mobile') === targetPage) {
+          link.classList.add('bg-frost-50', 'text-frost-700');
+        } else {
+          link.classList.remove('bg-frost-50', 'text-frost-700');
+        }
+      });
+
+      // Close mobile drawer if open
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+      if (!mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.add('hidden');
+        mobileIcon.classList.remove('fa-xmark');
+        mobileIcon.classList.add('fa-bars');
+      }
+
+      // Update URL hash cleanly without jumping
+      if (window.location.hash !== `#${targetPage}`) {
+        history.pushState(null, '', `#${targetPage}`);
+      }
+
+      // Scroll smoothly to top of viewport
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    mobileMenuBtn.addEventListener('click', () => {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      if (isHidden) {
+        mobileIcon.classList.remove('fa-xmark');
+        mobileIcon.classList.add('fa-bars');
+      } else {
+        mobileIcon.classList.remove('fa-bars');
+        mobileIcon.classList.add('fa-xmark');
+      }
+    });
+
+    // Handle Browser Back/Forward Hash Navigation
+    window.addEventListener('hashchange', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (VALID_PAGES.includes(hash)) {
+        navigateTo(hash);
+      }
+    });
+
+    // Interactive Cape Town Suburb Dispatch Checker (Home Page)
+    function checkSuburbCoverage() {
+      const select = document.getElementById('suburb-select');
+      const result = document.getElementById('suburb-result');
+      const messages = {
+        northern: '<strong>Active Daily Route:</strong> Mobile technicians stationed in Northern Suburbs (Bellville, Durbanville & surrounds) for same-day AC & refrigeration callouts.',
+        city: '<strong>Active Daily Route:</strong> Rapid CBD & Atlantic Seaboard coverage including Sea Point, Green Point, Waterfront & Camps Bay.',
+        southern: '<strong>Active Daily Route:</strong> Full residential and commercial coverage across Claremont, Rondebosch, Constantia & Tokai.',
+        westcoast: '<strong>Active Daily Route:</strong> Dedicated West Coast technicians serving Century City, Table View, Blouberg & Parklands.',
+        helderberg: '<strong>Scheduled &amp; Emergency Coverage:</strong> Servicing Somerset West, Strand, Gordon’s Bay & Stellenbosch.',
+        southpeninsula: '<strong>Scheduled &amp; Emergency Coverage:</strong> Covering Muizenberg, Fish Hoek, Noordhoek & Simon’s Town.'
+      };
+      result.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600"></i><span>${messages[select.value]}</span>`;
+    }
+
+    // Interactive Service Scope Checklist (Services Page)
+    const SERVICE_SCOPES = {
+      'split-ac': {
+        service: {
+          title: 'Split AC Preventative Service & Deep Clean',
+          badge: 'Recommended Every 6–12 Months',
+          items: [
+            'Anti-bacterial chemical wash of indoor evaporator coil & blower barrel',
+            'High-pressure rinse of outdoor condenser coil to boost energy efficiency',
+            'Filter removal, sanitising & condensate drain line flushing (prevents indoor leaks)',
+            'Operating refrigerant pressure check, superheat check & electrical amp-draw test'
+          ]
+        },
+        repair: {
+          title: 'Split AC Breakdown & Fault Repair Scope',
+          badge: 'Same-Day Cape Town Diagnostics',
+          items: [
+            'Full error-code & electrical component testing (PCB, sensors, capacitor, fan motor)',
+            'Nitrogen pressure leak testing & flare joint inspection',
+            'Precision refrigerant evacuation & recharging (R410A / R32 / R22)',
+            'Post-repair cooling delta-T temperature verification'
+          ]
+        },
+        install: {
+          title: 'New Split Air Conditioner Installation Scope',
+          badge: 'Neat & Compliant Installation',
+          items: [
+            'Heat-load sizing recommendation for your room or office space',
+            'Heavy-duty wall brackets, insulated copper piping & UV-protected PVC trunking',
+            'Vacuum pump evacuation to moisture-free specs before releasing refrigerant',
+            'Electrical isolator connection, commissioning & remote control handover'
+          ]
+        }
+      },
+      'commercial-ac': {
+        service: {
+          title: 'Commercial Cassette / Ducted AC Servicing',
+          badge: 'Quarterly / Bi-Annual SLA Available',
+          items: [
+            'Evaporator coil chemical clean, fascia grille wash & filter sanitisation',
+            'Condensate lift-pump float switch & drain pan testing',
+            'Contactor, relay, phase protection & compressor current checks',
+            'Supply air diffuser temperature & airflow balancing report'
+          ]
+        },
+        repair: {
+          title: 'Commercial HVAC Repair & Diagnostics',
+          badge: 'Priority Business Support',
+          items: [
+            'Three-phase & single-phase electrical fault isolation',
+            'Condensate pump replacement, fan motor & control board repairs',
+            'Refrigerant leak repair, filter drier replacement & system recharge',
+            'Detailed job card for commercial property & facility managers'
+          ]
+        },
+        install: {
+          title: 'Commercial Cassette / Hide-Away Installation',
+          badge: 'Custom Site Quote',
+          items: [
+            'On-site ceiling void & ducting layout assessment in Cape Town',
+            'Threaded-rod suspension, insulated refrigerant lines & condensate drainage',
+            'Wired wall controller setup & multi-zone climate balancing',
+            'Full commissioning & operator training'
+          ]
+        }
+      },
+      'cold-room': {
+        service: {
+          title: 'Walk-In Cold / Freezer Room Maintenance',
+          badge: 'Prevent Stock Loss',
+          items: [
+            'Condenser coil degreasing & fin straightening for optimal heat rejection',
+            'Evaporator defrost cycle, heater element & drain heater verification',
+            'Digital controller (Dixell / Eliwell) probe calibration & alarm check',
+            'Door gasket seal, strip curtain & heated pressure-relief valve inspection'
+          ]
+        },
+        repair: {
+          title: '24/7 Cold Room Emergency Breakdown Repair',
+          badge: 'Urgent Cold-Chain Response',
+          items: [
+            'Immediate compressor, contactor, overload & fan motor fault finding',
+            'Expansion valve (TXV), solenoid valve & sight-glass moisture check',
+            'Leak detection, brazing & R404A / R134a / R449A refrigerant charge',
+            'Pull-down temperature verification to safe food-storage specs'
+          ]
+        },
+        install: {
+          title: 'Cold Room & Freezer Room Plant Installation',
+          badge: 'Turnkey Commercial Cooling',
+          items: [
+            'Blower coil evaporator & outdoor weatherproof condensing unit installation',
+            'Pre-wired electrical control panel with phase-failure protection',
+            'Digital temperature display & high-temp warning alarm configuration',
+            'Full commissioning & temperature log verification'
+          ]
+        }
+      },
+      'display-fridge': {
+        service: {
+          title: 'Display & Under-Bar Fridge Servicing',
+          badge: 'Retail & Hospitality Care',
+          items: [
+            'Dust & grease removal from under-counter condenser coils',
+            'Condenser & evaporator fan blade cleaning and bearing check',
+            'Thermostat accuracy check & door magnetic gasket seal inspection',
+            'Electrical cord, plug-top & compressor start-relay inspection'
+          ]
+        },
+        repair: {
+          title: 'Commercial Display / Bar Fridge Repair',
+          badge: 'Fast On-Site Turnaround',
+          items: [
+            'Start relay, overload protector, thermostat & fan motor replacement',
+            'Hermetic compressor replacement & capillary/filter-drier service',
+            'Refrigerant leak repair & precision weighing-in of R134a / R290 / R600a',
+            'Cabinet pull-down test to beverage/deli target temperature'
+          ]
+        },
+        install: {
+          title: 'Commercial Refrigeration Setup & Commissioning',
+          badge: 'Ready for Trade',
+          items: [
+            'Ventilation clearance check for built-in under-bar & display units',
+            'Digital controller temperature setpoint optimization',
+            'Surge protection check & operational handover'
+          ]
+        }
+      }
+    };
+
+    function updateServiceChecklist() {
+      const eq = document.getElementById('calc-equipment').value;
+      const act = document.getElementById('calc-action').value;
+      const data = SERVICE_SCOPES[eq][act];
+
+      document.getElementById('checklist-title').textContent = data.title;
+      document.getElementById('checklist-badge').textContent = data.badge;
+
+      const listEl = document.getElementById('checklist-items');
+      listEl.innerHTML = data.items
+        .map(
+          (item) =>
+            `<li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-frost-600 mt-1 shrink-0"></i><span>${item}</span></li>`
+        )
+        .join('');
+    }
+
+    // Initialize default checklist on load
+    updateServiceChecklist();
+
+    // Send Checklist Scope straight into Contact Form
+    function sendChecklistToQuote() {
+      const eqText = document.getElementById('calc-equipment').selectedOptions[0].text;
+      const actText = document.getElementById('calc-action').selectedOptions[0].text;
+      const qtyText = document.getElementById('calc-qty').value;
+
+      navigateTo('contact');
+      const detailsField = document.getElementById('q-details');
+      detailsField.value = `Equipment: ${eqText}\nService Needed: ${actText}\nQuantity: ${qtyText}\n\nPlease contact me with availability and pricing in Cape Town.`;
+      detailsField.focus();
+    }
+
+    // Preselect Quote from Service Cards
+    function preselectQuote(serviceLabel) {
+      navigateTo('contact');
+      const detailsField = document.getElementById('q-details');
+      detailsField.value = `Enquiry regarding: ${serviceLabel}. Please get in touch to arrange a quote / technician visit.`;
+      detailsField.focus();
+    }
+
+    // FAQ Accordion Toggle (About Page)
+    function toggleFaq(index) {
+      const body = document.getElementById(`faq-body-${index}`);
+      const icon = document.getElementById(`faq-icon-${index}`);
+      const isHidden = body.classList.toggle('hidden');
+      icon.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(180deg)';
+    }
+
+    // Projects Filter (Projects Page)
+    function filterProjects(category) {
+      document.querySelectorAll('.project-filter-btn').forEach((btn) => {
+        if (btn.getAttribute('data-filter') === category) {
+          btn.classList.remove('bg-frost-50', 'text-frost-700');
+          btn.classList.add('bg-frost-700', 'text-white');
+        } else {
+          btn.classList.remove('bg-frost-700', 'text-white');
+          btn.classList.add('bg-frost-50', 'text-frost-700');
+        }
+      });
+
+      document.querySelectorAll('.project-card').forEach((card) => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Project Modal Lightbox
+    function openProjectModal(title, location, desc, imgUrl) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-location').innerHTML = `<i class="fa-solid fa-location-dot"></i> ${location}`;
+      document.getElementById('modal-desc').textContent = desc;
+      document.getElementById('modal-img').src = imgUrl;
+      document.getElementById('project-modal').classList.remove('hidden');
+    }
+
+    function closeProjectModal() {
+      document.getElementById('project-modal').classList.add('hidden');
+    }
+
+    // Quote Form Submission & WhatsApp / Mailto Integration
+    function handleQuoteSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('q-name').value.trim();
+      const phone = document.getElementById('q-phone').value.trim();
+      const suburb = document.getElementById('q-suburb').value.trim();
+      const service = document.getElementById('q-service').value;
+      const urgency = document.getElementById('q-urgency').value;
+      const details = document.getElementById('q-details').value.trim();
+
+      const confirmBox = document.getElementById('quote-confirmation');
+      const confirmText = document.getElementById('quote-confirmation-text');
+      const mailtoLink = document.getElementById('quote-mailto-link');
+
+      confirmText.textContent = `Thank you, ${name}! Your ${urgency.toLowerCase()} request for ${service} in ${suburb} is ready. A Frostbursters technician will reach out to ${phone} shortly.`;
+
+      const subject = encodeURIComponent(`Frostbursters Quote Request: ${service} (${suburb})`);
+      const body = encodeURIComponent(
+        `Name / Business: ${name}\nPhone: ${phone}\nSuburb: ${suburb}\nService: ${service}\nPriority: ${urgency}\n\nDetails:\n${details}`
+      );
+      mailtoLink.href = `mailto:info@frostbursters.co.za?subject=${subject}&body=${body}`;
+
+      confirmBox.classList.remove('hidden');
+      confirmBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function sendFormViaWhatsApp() {
+      const name = document.getElementById('q-name').value.trim() || 'Prospective Client';
+      const phone = document.getElementById('q-phone').value.trim() || 'Not provided';
+      const suburb = document.getElementById('q-suburb').value.trim() || 'Cape Town';
+      const service = document.getElementById('q-service').value;
+      const urgency = document.getElementById('q-urgency').value;
+      const details = document.getElementById('q-details').value.trim() || 'Please contact me regarding a quote.';
+
+      const msg = encodeURIComponent(
+        `Hi Frostbursters Cape Town!\n*Name:* ${name}\n*Phone:* ${phone}\n*Suburb:* ${suburb}\n*Service:* ${service}\n*Priority:* ${urgency}\n*Details:* ${details}`
+      );
+      window.open(`https://wa.me/27791870281?text=${msg}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Initialize initial route from URL hash on page load
+    window.addEventListener('DOMContentLoaded', () => {
+      const initialHash = window.location.hash.replace('#', '');
+      navigateTo(VALID_PAGES.includes(initialHash) ? initialHash : 'home');
+    });
+  </script>
+</body>
+</html>
